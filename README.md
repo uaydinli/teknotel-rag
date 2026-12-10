@@ -24,3 +24,6 @@ This repository is the persistent project record. In this ChatGPT conversation, 
 ## Current Graylog investigation
 The discovery scope is: stream rules, pipeline definitions, pipeline-to-stream bindings, pipeline rules, index sets, and index ranges.
 The exact MongoDB command output is not present in the current repository context, so no unverified values are recorded.
+
+## OoklaServer shared references
+- [OoklaServer performance and bandwidth reference](docs/OOKLA-SERVER-PERFORMANCE-AND-BANDWIDTH.md) — shared hardware, NIC/PCIe, network path, MTU/MSS, TCP BDP/buffers, CUBIC/BBR, qdisc, and per-host change gates for all Teknotel OoklaServer deployments.
